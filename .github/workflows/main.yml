@@ -36,4 +36,4 @@ jobs:
             git pull origin main
             npm ci
             npm run build
-            pm2 restart stansbooth-admin-frontend
+            pm2 restart github-action-test
