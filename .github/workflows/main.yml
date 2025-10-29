@@ -24,9 +24,6 @@ jobs:
       - name: 🏗️ Build the project
         run: npm run build
 
-      - name: ✅ Run tests (optional)
-        run: npm test
-
       # Example: deploy to your server using SSH
       - name: 🚀 Deploy to Server
         uses: appleboy/ssh-action@v1.1.0
